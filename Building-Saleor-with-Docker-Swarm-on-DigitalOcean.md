@@ -50,17 +50,17 @@ This guide details instructions on how to build Saleor for production using Dock
         * AWS_ACCESS_KEY_ID: `spaces-access-key`
         * AWS_SECRET_ACCESS_KEY: `spaces-secret-access-key`
     * ADD [stack-proxy.yml](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/stack-proxy.yml)
-    * MODIFY saleor/Dockerfile [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/Dockerfile.saleorcore)
+    * MODIFY **saleor/Dockerfile** [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/Dockerfile.saleorcore)
         * Change `ALLOWED_CLIENT_HOSTS` to match your domain
-    * MODIFY saleor-storefront/Dockerfile [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/Dockerfile.storefront)
+    * MODIFY **saleor-storefront/Dockerfile** [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/Dockerfile.storefront)
         * Change `API_URI` to your domain name
-    * MODIFY saleor-dashboard/Dockerfile [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/Dockerfile.dashboard)
+    * MODIFY **saleor-dashboard/Dockerfile** [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/Dockerfile.dashboard)
         * Change `API_URI` to your domain name and note the dashboard is mounted to `/admin/`
-    * MODIFY saleor-storefront/nginx/default.conf [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/storefront-default.conf)
+    * MODIFY **saleor-storefront/nginx/default.conf** [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/storefront-default.conf)
         * Change `server_name` to your domain name
-    * MODIFY saleor-dashboard/nginx/default.conf [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/dashboard-default.conf)
+    * MODIFY **saleor-dashboard/nginx/default.conf** [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/dashboard-default.conf)
         * Change `server_name` to your domain name
-    * MODIFY saleor/saleor/settings.py for production
+    * MODIFY **saleor/saleor/settings.py**
         * `DEBUG = False`
         * INTERNAL_IPS
         * MIDDLEWARE add the following middlewares to the list for security:
