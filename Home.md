@@ -1,1 +1,1 @@
-[Build and Deploy Saleor with Docker Swarm on DigitalOcean](https://github.com/cyberdemic/Saleor-Production-Documents/wiki/Building-Saleor-with-Docker-Swarm-on-DigitalOcean)
+[Build and Deploy Saleor with Docker Swarm on DigitalOcean](https://github.com/cyberdemic/Saleor-Production-Documents/wiki/Build-and-Deploy-Saleor-with-Docker-Swarm-on-DigitalOcean)
