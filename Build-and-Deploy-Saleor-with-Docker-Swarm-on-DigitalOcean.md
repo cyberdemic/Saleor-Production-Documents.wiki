@@ -148,5 +148,5 @@ This guide details the steps on building and hosting Saleor on DigitalOcean usin
     * Storefront: `https://yourdomain.com`
     * Dashboard: `https://yourdomain.com/dashboard/`
     * Api: `https://yourdomain.com/graphql/`
-    * Traefik: 'https://traefik.yourdomain.com`
+    * Traefik: `https://traefik.yourdomain.com`
 
