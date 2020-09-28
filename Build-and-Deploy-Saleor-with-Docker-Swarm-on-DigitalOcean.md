@@ -57,10 +57,13 @@ This guide details the steps on building and hosting Saleor on DigitalOcean usin
     * UPDATE **saleor/Dockerfile** [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/saleor/Dockerfile)
         * Change `ALLOWED_CLIENT_HOSTS` to match your domain
         * Make sure you're using `requirements.txt` and NOT `requirements_dev.txt`
+        * Note: build will fail if HIGH/CRITICAL vulnerabilities. Optionally set to `--exit-code 0` to to not fail build.
     * UPDATE **saleor-storefront/Dockerfile** [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/saleor-storefront/Dockerfile)
         * Change `API_URI` to your domain name
+        * Note: build will fail if HIGH/CRITICAL vulnerabilities. Optionally set to `--exit-code 0` to to not fail build.
     * UPDATE **saleor-dashboard/Dockerfile** [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/saleor-dashboard/Dockerfile)
         * Change `API_URI` to your domain name
+        * Note: build will fail if HIGH/CRITICAL vulnerabilities. Optionally set to `--exit-code 0` to to not fail build.
     * UPDATE **saleor-storefront/nginx/default.conf** [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/saleor-storefront/nginx/default.conf)
         * Change `example.com` to your domain name
     * UPDATE **saleor-dashboard/nginx/default.conf** [file](https://github.com/cyberdemic/Saleor-Production-Documents/blob/master/saleor-dashboard/nginx/default.conf)
