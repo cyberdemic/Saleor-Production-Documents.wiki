@@ -132,6 +132,9 @@ This guide details the steps on building and hosting Saleor on DigitalOcean usin
     * Deploy the stack: `docker stack deploy -c stack-saleor.yml saleor`
         * Add `--with-registry-auth` if using a private repo
         * Run `docker service ls` to see when services are up.
-        * If needing to migrate the database you need to run the commands inside the container:
+        * If you need to migrate the database you need to run the commands inside the container:
             * `docker container exec $(docker container ls --filter name=saleor_api -q) python manage.py migrate`
+        * Also make sure you are within the docker context of one of your servers:
+            * `docker-machine env server_name` (e.g. ddvc1)
+            * Run `eval` command from output of above command.
 
