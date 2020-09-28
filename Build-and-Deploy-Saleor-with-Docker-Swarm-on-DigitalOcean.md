@@ -144,4 +144,9 @@ This guide details the steps on building and hosting Saleor on DigitalOcean usin
         * Also make sure you are within the docker context of one of your servers:
             * `docker-machine env server_name` (e.g. ddvc1)
             * Run `eval` command from output of above command.
+3. URLs for services:
+    * Storefront: `https://yourdomain.com`
+    * Dashboard: `https://yourdomain.com/dashboard/`
+    * Api: `https://yourdomain.com/graphql/`
+    * Traefik: 'https://traefik.yourdomain.com`
 
