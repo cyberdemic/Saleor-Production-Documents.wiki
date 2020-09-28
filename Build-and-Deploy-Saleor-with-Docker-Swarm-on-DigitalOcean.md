@@ -116,7 +116,7 @@ This guide details the steps on building and hosting Saleor on DigitalOcean usin
         * `docker service service_name` - get logs for different services
 
 11. Add your domain name and any required subdomains to DigitalOcean: Adding domains ([Tutorial](https://www.digitalocean.com/docs/networking/dns/how-to/add-domains/)). Adding subdomains ([Tutorial](https://www.digitalocean.com/docs/networking/dns/how-to/add-subdomain/)).
-    * Required subdomains: `traefik.example.com` - for proxy dashboard
+    * Required subdomains: `traefik.yourdomain.com` - for proxy dashboard
 
 
 # Deploy
