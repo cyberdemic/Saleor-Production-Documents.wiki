@@ -12,6 +12,7 @@ This guide details the steps on building and hosting Saleor on DigitalOcean usin
 
 1. Optional: To host media and static files on DigitalOcean: create 2 DigitalOcean spaces, one for media and one for static files. Then create a Spaces API key and secret. Keep note of your bucket names, the region they were created in, and your API key/secret. ([Tutorial](https://www.digitalocean.com/community/tutorials/how-to-create-a-digitalocean-space-and-api-key))
     * If you have an existing Saleor `media/` folder upload its contents to your `media-bucket` that was just created.
+    * Make sure to change the CORS settings of the spaces to match [Saleor Docs](https://docs.saleor.io/docs/next/developer/running-saleor/s3#cross-origin-resource-sharing)
 
 2. Create a new PostgreSQL(version 11) database on DigitalOcean. ([Tutorial](https://www.digitalocean.com/docs/databases/postgresql/how-to/create/))
     * Once created: go to tab “Users & Databases” create a new user “saleor”.
